@@ -14,3 +14,5 @@ Resources:
    * https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
    * https://ryanstutorials.net/linuxtutorial/
 * Imaging analysis: 
+   * https://bioimagebook.github.io/
+   * https://forum.image.sc/
