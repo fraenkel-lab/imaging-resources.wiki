@@ -1,8 +1,11 @@
 # Announcements
-* Mailing list: fraenkel-imaging
-   * For updates and meeting announcements.
-* Slack: #imaging
-   * For quick questions and discussions.
+Mailing list: fraenkel-imaging
+* For updates and meeting announcements.
+* Contact Nhan to be added to the mailing list.
+
+Slack: #imaging
+* For quick questions and discussions.
+* Channel is public and can be added under "Add channels".
 
 # Pages
 1. [Microscope](https://github.com/fraenkel-lab/imaging-resources/wiki/1.-Microscope)
