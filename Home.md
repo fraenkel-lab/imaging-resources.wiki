@@ -1,6 +1,8 @@
 # Announcements
 * Mailing list: fraenkel-imaging
+   * For updates and meeting announcements.
 * Slack: #imaging
+   * For quick questions and discussions.
 
 # Pages
 1. [Microscope](https://github.com/fraenkel-lab/imaging-resources/wiki/1.-Microscope)
