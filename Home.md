@@ -15,7 +15,7 @@ Slack: #imaging
 5. [Analysis](https://github.com/fraenkel-lab/imaging-resources/wiki/5.-Analysis)
 
 # Resources
-* Terminal commands: 
+* Terminal usage: 
    * https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
    * https://ryanstutorials.net/linuxtutorial/
 * Imaging analysis: 
