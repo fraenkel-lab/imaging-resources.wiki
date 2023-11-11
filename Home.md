@@ -1,5 +1,5 @@
 # Announcements
-Mailing list: fraenkel-imaging
+Mailing list: fraenkel_lab_imaging
 * For updates and meeting announcements.
 * Contact Nhan to be added to the mailing list.
 
